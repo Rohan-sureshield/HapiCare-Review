@@ -1,0 +1,76 @@
+/*
+ * HapiCare design tokens.
+ *
+ * SOURCE: values marked [live] were read from computed styles on https://www.hapicare.com/
+ * (inspected 22 Oct 2026 in a browser). Values marked [derived] are not on the live site; they
+ * extend the palette for UI states and were chosen to sit within the existing teal family.
+ */
+
+:root {
+  /* Typography ----------------------------------------------------------- */
+  /* [live] Satoshi from Fontshare, weights 400/500/700 loaded on the live site. */
+  --font-sans: 'Satoshi', 'Figtree', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fw-regular: 400;
+  --fw-medium: 500; /* [live] headings use 500 */
+  --fw-bold: 700;
+
+  /* [live] h1/h2 36px, tracking -1px / -0.6px; body 16px/24px. Larger display sizes [derived]. */
+  --fs-display: clamp(2.35rem, 1.6rem + 3.2vw, 4rem);
+  --fs-h1: clamp(2.1rem, 1.6rem + 2vw, 3.1rem);
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.3vw, 2.4rem);
+  --fs-h3: 1.25rem;
+  --fs-h4: 1.125rem; /* [live] h3 18px */
+  --fs-body: 1rem;
+  --fs-lead: 1.1875rem;
+  --fs-small: 0.875rem;
+  --fs-micro: 0.78rem;
+  --tracking-tight: -0.02em;
+
+  /* Colour --------------------------------------------------------------- */
+  --hc-ink: #043e4e; /* [live] primary text + headings, rgb(4,62,78) */
+  --hc-ink-deep: #032730; /* [live] rgb(3,39,48) */
+  --hc-slate: #1a3138; /* [live] rgb(26,49,56) */
+  --hc-teal-700: #06617a; /* [live] module titles + gradient end, rgb(6,97,122) */
+  --hc-teal-500: #0995bc; /* [live] gradient start + logo "Care", rgb(9,149,188) */
+  --hc-teal-300: #619aaa; /* [live] rgb(97,154,170) */
+  --hc-sky-200: #b3dde9; /* [live] rgb(179,221,233) */
+  --hc-sky-100: #e7f6fb; /* [derived] from live rgba(195,238,250,.3) over white */
+  --hc-sky-50: #f4fafc; /* [derived] section tint */
+  --hc-body: rgba(26, 26, 26, 0.8); /* [live] paragraph colour */
+  --hc-muted: #4f6870; /* [derived] secondary text, AA on white */
+  --hc-line: #e8e9e9; /* [live] rgb(232,233,233) */
+  --hc-line-cool: #d7e8ee; /* [derived] card borders on tinted surfaces */
+  --hc-white: #ffffff;
+
+  /* [live] primary button gradient */
+  --hc-gradient: linear-gradient(154deg, #0995bc 0%, #06617a 99.55%);
+
+  /* Status colours [derived] — always paired with a text label, never colour alone. */
+  --st-done: #1d7350;
+  --st-done-bg: #e6f4ed;
+  --st-active: #06617a;
+  --st-active-bg: #e2f3f9;
+  --st-attention: #8a5300;
+  --st-attention-bg: #fdf1dc;
+  --st-waiting: #55606a;
+  --st-waiting-bg: #eef1f3;
+
+  /* Shape ---------------------------------------------------------------- */
+  --radius-btn: 8px; /* [live] buttons */
+  --radius-sm: 8px;
+  --radius-md: 12px; /* [live] nav pills */
+  --radius-lg: 18px; /* [derived] cards / product surfaces */
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(4, 62, 78, 0.05), 0 8px 24px -12px rgba(4, 62, 78, 0.18);
+  --shadow-surface: 0 2px 4px rgba(4, 62, 78, 0.04), 0 24px 60px -24px rgba(4, 62, 78, 0.35);
+
+  /* Layout --------------------------------------------------------------- */
+  --container: 1200px;
+  --container-narrow: 760px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section-y: clamp(64px, 8vw, 112px);
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --focus-ring: 0 0 0 3px #ffffff, 0 0 0 5px #0995bc;
+}
